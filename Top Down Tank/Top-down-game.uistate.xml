@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2uistate>
+    <!--This is a UI state file - its content describes the user interface settings when the project was last open.
+It is entirely optional and the project will load without it.  If you are placing the project under source control,
+you probably do not want to add any .uistate.xml files to the repository.-->
+    <configurations>
+        <active>
+            <configuration name="HTML5" />
+        </active>
+        <display name="HTML5" />
+    </configurations>
+    <open-tabs>
+        <layout order="0">menu-utama</layout>
+        <layout active="1" order="2">main-game</layout>
+        <layout order="4">score</layout>
+        <layout order="6">top10</layout>
+        <event-sheet order="1">event-menu-utama</event-sheet>
+        <event-sheet order="3">event-main-game</event-sheet>
+        <event-sheet order="5">event-score</event-sheet>
+        <event-sheet order="7">event-top10</event-sheet>
+    </open-tabs>
+    <properties>
+        <property expanded="1" name="About" />
+        <property expanded="1" name="Project settings" />
+        <property expanded="0" name="Window Size" />
+        <property expanded="1" name="Configuration Settings" />
+    </properties>
+    <families-expanded root="1" />
+    <folders-expanded>
+        <folder expanded="1" path="object-folder/" />
+        <folder expanded="1" path="layout-folder/" />
+        <folder expanded="1" path="event-folder/" />
+        <folder expanded="1" path="file-folder/" />
+        <folder expanded="1" path="sound-folder/" />
+        <folder expanded="1" path="music-folder/" />
+        <folder expanded="0" path="file-folder/Icons/" />
+        <folder expanded="1" path="animation-folder/logo/" />
+        <folder expanded="1" path="animation-folder/tb_mulai/" />
+        <folder expanded="1" path="animation-folder/player/" />
+        <folder expanded="1" path="animation-folder/senjata/" />
+        <folder expanded="1" path="animation-folder/peluru/" />
+        <folder expanded="1" path="animation-folder/tembok/" />
+        <folder expanded="1" path="animation-folder/ledakan/" />
+        <folder expanded="1" path="animation-folder/tembok2/" />
+        <folder expanded="1" path="animation-folder/from_score/" />
+        <folder expanded="1" path="animation-folder/simpan/" />
+        <folder expanded="1" path="animation-folder/kunci/" />
+        <folder expanded="1" path="animation-folder/trap/" />
+        <folder expanded="1" path="animation-folder/mulai2/" />
+        <folder expanded="1" path="animation-folder/tambah_peluru/" />
+        <folder expanded="1" path="animation-folder/top10/" />
+        <folder expanded="1" path="animation-folder/exit/" />
+        <folder expanded="1" path="animation-folder/tb_lanjut/" />
+        <folder expanded="1" path="animation-folder/tb_pause/" />
+        <folder expanded="1" path="animation-folder/TURRET/" />
+        <folder expanded="1" path="animation-folder/Sprite/" />
+        <folder expanded="1" path="animation-folder/peluru_musuh/" />
+    </folders-expanded>
+</c2uistate>

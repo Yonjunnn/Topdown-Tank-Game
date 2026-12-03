@@ -1,0 +1,531 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>Top-down-game</name>
+    <description></description>
+    <version>1.0.0.0</version>
+    <author>Yuan Eka Pratama</author>
+    <author-email></author-email>
+    <author-website>http://</author-website>
+    <app-id>com.mycompany.myapp</app-id>
+    <unique-id>2m2oqhlgof90t</unique-id>
+    <saved-with-version>28000</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Arr" version="1">Array</plugin>
+        <plugin author="Scirra" id="Function" version="1">Function</plugin>
+        <plugin author="Scirra" id="Mouse" version="1">Mouse</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Text" version="1">Text</plugin>
+        <plugin author="Scirra" id="TextBox" version="1">Text box</plugin>
+        <plugin author="Scirra" id="TiledBg" version="1">Tiled Background</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="Bullet" version="1">Bullet</behavior>
+        <behavior author="Scirra" id="EightDir" version="1">8 Direction</behavior>
+        <behavior author="Scirra" id="Fade" version="1">Fade</behavior>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
+        <behavior author="Scirra" id="Turret" version="1">Turret</behavior>
+        <behavior author="Scirra" id="bound" version="1">Bound to layout</behavior>
+        <behavior author="Scirra" id="scrollto" version="1">Scroll To</behavior>
+        <behavior author="Scirra" id="solid" version="1">Solid</behavior>
+    </used-behaviors>
+    <used-effects />
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>854</width>
+        <height>480</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Scale outer</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Progress bar &amp; logo</prop>
+        <prop name="Orientations">Landscape</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preview browser">Chrome</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="logo" sid="403441963626112">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="340407570134340" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501124" original-source="C:\Users\STMIK-III-08\Downloads\asset\shooter tank.png">
+                        <collision-poly>
+                            <point x="0.0269608" y="0.0247191" />
+                            <point x="0.5" y="0.0516854" />
+                            <point x="0.973039" y="0.0247191" />
+                            <point x="0.985295" y="0.501124" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                            <point x="0" y="0.498876" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tb_mulai" sid="483062638613815">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="942902337284148" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Users\STMIK-III-08\Downloads\asset\mulai.png">
+                        <collision-poly>
+                            <point x="0.040404" y="0.133333" />
+                            <point x="0.494949" y="0.0333333" />
+                            <point x="0.959596" y="0.133333" />
+                            <point x="0.989899" y="0.5" />
+                            <point x="0.959596" y="0.866667" />
+                            <point x="0.494949" y="0.966667" />
+                            <point x="0.040404" y="0.866667" />
+                            <point x="0.010101" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Mouse" sid="219616745768079">
+            <plugin id="Mouse" />
+        </object-type>
+        <object-type name="TiledBackground" sid="772874389437829">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Users\STMIK-III-08\Downloads\asset\bg2.png" />
+        </object-type>
+        <object-type name="player" sid="991388878550942">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="nyawa_player" sid="939275698632918" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="BoundToLayout" sid="616529080222922">
+                    <behavior id="bound" />
+                </behavior-type>
+                <behavior-type name="8Direction" sid="678935976699716">
+                    <behavior id="EightDir" />
+                </behavior-type>
+                <behavior-type name="ScrollTo" sid="689420271418467">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="5" loop="0" name="berhenti" pingpong="0" repeatcount="1" repeatto="0" sid="560606051572477" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berhenti\1.png">
+                        <collision-poly>
+                            <point x="0.0269608" y="0.0296496" />
+                            <point x="0.5" y="0.0619946" />
+                            <point x="0.973039" y="0.0296496" />
+                            <point x="0.830882" y="0.498652" />
+                            <point x="0.973039" y="0.97035" />
+                            <point x="0.5" y="0.93531" />
+                            <point x="0.0269608" y="0.97035" />
+                            <point x="0.122549" y="0.498652" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berhenti\1.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berhenti\2.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berhenti\3.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berhenti\4.png" />
+                </animation>
+                <animation framecount="4" loop="1" name="berjalan" pingpong="0" repeatcount="1" repeatto="0" sid="373765552047685" speed="7">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berjalan\1.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berjalan\2.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berjalan\3.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501348" original-source="C:\Users\STMIK-III-08\Downloads\asset\tang berjalan\4.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="senjata" sid="452941617110905">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="586815424214114" speed="5">
+                    <frame duration="1" hotspotX="0.405488" hotspotY="0.506944" original-source="C:\Users\STMIK-III-08\Downloads\asset\senjata.png">
+                        <image-point name="Imagepoint 1" x="0.97561" y="0.465278" />
+                        <collision-poly>
+                            <point x="0.146341" y="0.0416667" />
+                            <point x="0.405488" y="0.00694444" />
+                            <point x="0.579268" y="0.236111" />
+                            <point x="0.996951" y="0.5" />
+                            <point x="0.542683" y="0.6875" />
+                            <point x="0.405488" y="0.986111" />
+                            <point x="0.152439" y="0.951389" />
+                            <point x="0.00304878" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="peluru" sid="808036638334937">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="506619255907424">
+                    <behavior id="Bullet" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="453103304118253" speed="5">
+                    <frame duration="1" hotspotX="0.502203" hotspotY="0.502203" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\peluru.png">
+                        <collision-poly>
+                            <point x="0.145374" y="0.145374" />
+                            <point x="0.502203" y="0.00440529" />
+                            <point x="0.854626" y="0.154185" />
+                            <point x="0.995595" y="0.502203" />
+                            <point x="0.85022" y="0.85022" />
+                            <point x="0.502203" y="0.995595" />
+                            <point x="0.154185" y="0.854626" />
+                            <point x="0.00440529" y="0.502203" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tembok" sid="240906600145585">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="tembok" sid="709478806607980" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Solid" sid="255701421272393">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="590139367967836" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\tembok.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="ledakan" sid="114599741905827">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Fade" sid="282445283173868">
+                    <behavior id="Fade" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="810951286753515" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.504854" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\explode.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="score" sid="105702922624881">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="tembok2" sid="853427763998200">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="tembok2" sid="304035001319767" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Sine" sid="567521305633770">
+                    <behavior id="Sin" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="459762242136995">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="258689011803031" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\ASSET GAME\3 Objects\Boxes\2_Idle.png">
+                        <collision-poly>
+                            <point x="0.0833333" y="0.0833333" />
+                            <point x="0.5" y="0.0416667" />
+                            <point x="0.916667" y="0.0833333" />
+                            <point x="0.958333" y="0.5" />
+                            <point x="0.916667" y="0.916667" />
+                            <point x="0.5" y="0.958333" />
+                            <point x="0.0833333" y="0.916667" />
+                            <point x="0.0416667" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="from_score" sid="675304674706055">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="622454407736212" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501229" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\form_score.png">
+                        <collision-poly>
+                            <point x="0.127451" y="0.127764" />
+                            <point x="0.5" y="0.201474" />
+                            <point x="0.79902" y="0.201474" />
+                            <point x="0.970588" y="0.498771" />
+                            <point x="0.936275" y="0.936118" />
+                            <point x="0.0637255" y="0.936118" />
+                            <point x="0.0441176" y="0.498771" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="score_akhir" sid="245245677485971">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="nama" sid="423666799718476">
+            <plugin id="TextBox" />
+        </object-type>
+        <object-type name="simpan" sid="700627828773985">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="968255689368003" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\simpan.png">
+                        <collision-poly>
+                            <point x="0.040404" y="0.133333" />
+                            <point x="0.494949" y="0.0333333" />
+                            <point x="0.959596" y="0.133333" />
+                            <point x="0.989899" y="0.5" />
+                            <point x="0.959596" y="0.866667" />
+                            <point x="0.494949" y="0.966667" />
+                            <point x="0.040404" y="0.866667" />
+                            <point x="0.010101" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="kunci" sid="259807060167954">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="498930756666982" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\hud_keyBlue.png">
+                        <collision-poly>
+                            <point x="0.282609" y="0.309524" />
+                            <point x="0.5" y="0.214286" />
+                            <point x="0.869565" y="0.142857" />
+                            <point x="0.869565" y="0.5" />
+                            <point x="0.608696" y="0.571429" />
+                            <point x="0.5" y="0.928571" />
+                            <point x="0.130435" y="0.857143" />
+                            <point x="0.0217391" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Function" sid="418603197850909">
+            <plugin id="Function" />
+        </object-type>
+        <object-type global="1" name="Array" sid="498761093178445">
+            <plugin id="Arr" />
+        </object-type>
+        <object-type name="trap" sid="671115548633570">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="7" loop="1" name="idle" pingpong="0" repeatcount="1" repeatto="0" sid="835821662029013" speed="7">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="nyawa" sid="840009356114556">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="mulai2" sid="634732878384766">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="261898511946483" speed="5">
+                    <frame duration="1" hotspotX="0.505155" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\mulai.png">
+                        <collision-poly>
+                            <point x="0.0309278" y="0.107143" />
+                            <point x="0.494845" y="0" />
+                            <point x="0.969072" y="0.107143" />
+                            <point x="1" y="0.5" />
+                            <point x="0.969072" y="0.892857" />
+                            <point x="0.494845" y="1" />
+                            <point x="0.0309278" y="0.892857" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tambah_peluru" sid="474332000525073">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="661130398058564" speed="5">
+                    <frame duration="1" hotspotX="0.502203" hotspotY="0.502203" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\peluru.png">
+                        <collision-poly>
+                            <point x="0.145374" y="0.145374" />
+                            <point x="0.502203" y="0.00440529" />
+                            <point x="0.854626" y="0.154185" />
+                            <point x="0.995595" y="0.502203" />
+                            <point x="0.85022" y="0.85022" />
+                            <point x="0.502203" y="0.995595" />
+                            <point x="0.154185" y="0.854626" />
+                            <point x="0.00440529" y="0.502203" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="peluru_teks" sid="317790859834190">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="top10" sid="359157226645644">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="678579224521865" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.508197" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\top10.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="exit" sid="919914554772281">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="893317150444738" speed="5">
+                    <frame duration="1" hotspotX="0.510638" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\exit.png">
+                        <collision-poly>
+                            <point x="0.12766" y="0.136364" />
+                            <point x="0.87234" y="0.136364" />
+                            <point x="0.829787" y="0.5" />
+                            <point x="0.87234" y="0.863636" />
+                            <point x="0.12766" y="0.863636" />
+                            <point x="0.170213" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="10_nama" sid="886661795651938">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="10_score" sid="483818999474103">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="tb_lanjut" sid="240784106057008">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="687614620445839" speed="5">
+                    <frame duration="1" hotspotX="0.505155" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\lanjut.png">
+                        <collision-poly>
+                            <point x="0.0309278" y="0.107143" />
+                            <point x="0.494845" y="0" />
+                            <point x="0.969072" y="0.107143" />
+                            <point x="1" y="0.5" />
+                            <point x="0.969072" y="0.892857" />
+                            <point x="0.494845" y="1" />
+                            <point x="0.0309278" y="0.892857" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tb_pause" sid="789286585656081">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="775239411211361" speed="5">
+                    <frame duration="1" hotspotX="0.505155" hotspotY="0.5" original-source="D:\PEMROGRAMAN GAME 2\Materi\assest\rehat.png">
+                        <collision-poly>
+                            <point x="0.0309278" y="0.107143" />
+                            <point x="0.494845" y="0" />
+                            <point x="0.969072" y="0.107143" />
+                            <point x="1" y="0.5" />
+                            <point x="0.969072" y="0.892857" />
+                            <point x="0.494845" y="1" />
+                            <point x="0.0309278" y="0.892857" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TURRET" sid="921485424878288">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Turret" sid="898628413094604">
+                    <behavior id="Turret" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="637717343675622" speed="5">
+                    <frame duration="1" hotspotX="0.481481" hotspotY="0.235294" original-source="D:\PEMROGRAMAN GAME 2\Materi\game\BEHAVIOR SHADOW, LINE OF SIGHT, PATHFINDING, TURRET\asset\PNG\Cannon4_color3\Cannon4_color3_1.png">
+                        <image-point name="Imagepoint 1" x="0.518519" y="0.941176" />
+                        <collision-poly>
+                            <point x="0.037037" y="0.27451" />
+                            <point x="0.481481" y="0.0196078" />
+                            <point x="0.962963" y="0.254902" />
+                            <point x="0.703704" y="0.509804" />
+                            <point x="0.703704" y="0.627451" />
+                            <point x="0.481481" y="0.509804" />
+                            <point x="0.296296" y="0.607843" />
+                            <point x="0.296296" y="0.509804" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite" sid="153467947527451">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="724105462623225" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\ACER\Downloads\5 Bullets\3.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.333333" y="0" />
+                            <point x="0.666667" y="0.333333" />
+                            <point x="1" y="0.333333" />
+                            <point x="1" y="1" />
+                            <point x="0.333333" y="1" />
+                            <point x="0.333333" y="0.666667" />
+                            <point x="0" y="0.333333" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="peluru_musuh" sid="738827872343404">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="744783419490297">
+                    <behavior id="Bullet" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="958297361900968" speed="5">
+                    <frame duration="1" hotspotX="0.578431" hotspotY="0.637255" />
+                </animation>
+            </animation-folder>
+        </object-type>
+    </object-folder>
+    <families />
+    <layout-folder>
+        <layout>menu-utama.xml</layout>
+        <layout>main-game.xml</layout>
+        <layout>score.xml</layout>
+        <layout>top10.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>event-menu-utama.xml</event-sheet>
+        <event-sheet>event-main-game.xml</event-sheet>
+        <event-sheet>event-score.xml</event-sheet>
+        <event-sheet>event-top10.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Mouse" uid="2" />
+        <global-instance type="Function" uid="49" />
+    </global-instances>
+    <sounds-folder />
+    <music-folder />
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+    </files-folder>
+</c2project>

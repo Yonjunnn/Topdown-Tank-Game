@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>event-top10</name>
+    <events>
+        <event-block sid="415419830381090">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="487062420954062" type="System" />
+            </conditions>
+            <actions>
+                <action id="0" name="Set text" sid="287911318849581" type="10_nama">
+                    <param id="0" name="Text">&quot;&quot;</param>
+                </action>
+                <action id="0" name="Set text" sid="794177552838479" type="10_score">
+                    <param id="0" name="Text">&quot;&quot;</param>
+                </action>
+            </actions>
+            <sub-events>
+                <event-block sid="448293856666377">
+                    <conditions>
+                        <condition id="-12" name="Repeat" sid="225124313647642" type="System">
+                            <param id="0" name="Count">Array.Width</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Set text" sid="765446782067790" type="10_nama">
+                            <param id="0" name="Text">Self.Text&amp;newline&amp;Array.At(loopindex,1)</param>
+                        </action>
+                        <action id="0" name="Set text" sid="470107031940990" type="10_score">
+                            <param id="0" name="Text">Self.Text&amp;newline&amp;Array.At(loopindex,0)</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-block>
+        <event-block sid="874806917215366">
+            <conditions>
+                <condition id="6" name="On object clicked" sid="974623208699783" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                    <param id="2" name="Object clicked">exit</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="855454936091367" type="System">
+                    <param id="0" name="Layout">menu-utama</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>

@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>event-main-game</name>
+    <events>
+        <variable constant="0" name="nyawa_turret" sid="948092979331582" static="0" type="number">1</variable>
+        <variable constant="0" name="peluru" sid="536482700114294" static="0" type="number">10</variable>
+        <variable constant="0" name="nyawa_player" sid="694266901561383" static="0" type="number">3</variable>
+        <variable constant="0" name="score" sid="269860308051921" static="0" type="number">0</variable>
+        <event-block sid="231635544632728">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="549662429299979" type="System" />
+            </conditions>
+            <actions>
+                <action id="-3" name="Set position" sid="311827260801741" type="senjata">
+                    <param id="0" name="X">player.X</param>
+                    <param id="1" name="Y">player.Y</param>
+                </action>
+                <action id="-22" name="Set angle toward position" sid="224409898901661" type="senjata">
+                    <param id="0" name="X">Mouse.X</param>
+                    <param id="1" name="Y">Mouse.Y</param>
+                </action>
+                <action id="0" name="Set text" sid="364978021711827" type="score">
+                    <param id="0" name="Text">&quot;SCORE = &quot;&amp;score</param>
+                </action>
+                <action id="0" name="Set text" sid="221441770918482" type="nyawa">
+                    <param id="0" name="Text">&quot;NYAWA = &quot;&amp;nyawa_player</param>
+                </action>
+                <action id="0" name="Set text" sid="589748057940981" type="peluru_teks">
+                    <param id="0" name="Text">&quot;PELURU = &quot;&amp;peluru</param>
+                </action>
+                <action behavior="Turret" id="1" name="Add object to target" sid="373065130981304" type="TURRET">
+                    <param id="0" name="Target">player</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="293993695062209">
+            <conditions>
+                <condition id="0" name="On click" sid="581571029819717" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                </condition>
+            </conditions>
+            <actions />
+            <sub-events>
+                <event-block sid="816926026195159">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="300952420816922" type="System">
+                            <param id="0" name="Variable">peluru</param>
+                            <param id="1" name="Comparison">4</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-11" name="Subtract from" sid="269014019326482" type="System">
+                            <param id="0" name="Variable">peluru</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="307334474949317" type="senjata">
+                            <param id="0" name="Object">peluru</param>
+                            <param id="1" name="Layer">1</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-block>
+        <event-block sid="417325903675244">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="100157316908941" type="tembok">
+                    <param id="0" name="Object">peluru</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="0" name="Spawn another object" sid="443962339850222" type="tembok">
+                    <param id="0" name="Object">ledakan</param>
+                    <param id="1" name="Layer">1</param>
+                    <param id="2" name="Image point">0</param>
+                </action>
+                <action id="-18" name="Rotate clockwise" sid="579403533972469" type="ledakan">
+                    <param id="0" name="Degrees">random(360)</param>
+                </action>
+                <action id="-9" name="Destroy" sid="924957113041322" type="peluru" />
+                <action id="-12" name="Subtract from" sid="245343170022973" type="tembok">
+                    <param id="0" name="Instance variable">tembok</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="568648729835640">
+            <conditions>
+                <condition id="-7" name="Compare instance variable" sid="438247045312386" type="tembok">
+                    <param id="0" name="Instance variable">tembok</param>
+                    <param id="1" name="Comparison">0</param>
+                    <param id="2" name="Value">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="151072642576675" type="tembok" />
+                <action id="-10" name="Add to" sid="974503155060488" type="System">
+                    <param id="0" name="Variable">score</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="682672695366817">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="195720045680288" type="tembok2">
+                    <param id="0" name="Object">peluru</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="0" name="Spawn another object" sid="275424786318029" type="tembok2">
+                    <param id="0" name="Object">ledakan</param>
+                    <param id="1" name="Layer">1</param>
+                    <param id="2" name="Image point">0</param>
+                </action>
+                <action id="-18" name="Rotate clockwise" sid="132953822640962" type="ledakan">
+                    <param id="0" name="Degrees">random(360)</param>
+                </action>
+                <action id="-9" name="Destroy" sid="769659758057943" type="peluru" />
+                <action id="-12" name="Subtract from" sid="223962490673612" type="tembok2">
+                    <param id="0" name="Instance variable">tembok2</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="844934584468532">
+            <conditions>
+                <condition id="-7" name="Compare instance variable" sid="491687412050130" type="tembok2">
+                    <param id="0" name="Instance variable">tembok2</param>
+                    <param id="1" name="Comparison">0</param>
+                    <param id="2" name="Value">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="603294376067508" type="tembok2" />
+                <action id="-10" name="Add to" sid="723815273731336" type="System">
+                    <param id="0" name="Variable">score</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="460537987905511">
+            <conditions>
+                <condition id="-14" name="Compare variable" sid="334219767718113" type="System">
+                    <param id="0" name="Variable">nyawa_turret</param>
+                    <param id="1" name="Comparison">0</param>
+                    <param id="2" name="Value">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="854228220713666" type="TURRET" />
+            </actions>
+        </event-block>
+        <event-block sid="355543878244557">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="830431259764917" type="System">
+                    <param id="0" name="Interval (seconds)">1.0</param>
+                </condition>
+            </conditions>
+            <actions />
+            <sub-events>
+                <event-block sid="214384015263632">
+                    <conditions>
+                        <condition behavior="Turret" id="0" name="Has target" sid="900242241547975" type="TURRET" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="375960309800334" type="TURRET">
+                            <param id="0" name="Object">peluru_musuh</param>
+                            <param id="1" name="Layer">1</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="860873807958378" type="TURRET">
+                            <param id="0" name="Object">ledakan</param>
+                            <param id="1" name="Layer">1</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-block>
+        <event-block sid="621578964816484">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="601371987021625" type="peluru">
+                    <param id="0" name="Object">TURRET</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="884204662516705" type="peluru" />
+                <action id="-11" name="Subtract from" sid="464055811017076" type="System">
+                    <param id="0" name="Variable">nyawa_turret</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="845574011436511">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="654380347130613" type="player">
+                    <param id="0" name="Object">tambah_peluru</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-10" name="Add to" sid="810412928441091" type="System">
+                    <param id="0" name="Variable">peluru</param>
+                    <param id="1" name="Value">10</param>
+                </action>
+                <action id="-9" name="Destroy" sid="137055029073236" type="tambah_peluru" />
+            </actions>
+        </event-block>
+        <event-block sid="166949899035844">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="501617507507572" type="player">
+                    <param id="0" name="Object">kunci</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="466545316658648" type="System">
+                    <param id="0" name="Layout">score</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="921354874757942">
+            <conditions>
+                <condition id="-14" name="Compare variable" sid="364909355855247" type="System">
+                    <param id="0" name="Variable">nyawa_player</param>
+                    <param id="1" name="Comparison">0</param>
+                    <param id="2" name="Value">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="201799084472977" type="System">
+                    <param id="0" name="Layout">score</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="148835268652989">
+            <conditions>
+                <condition id="6" name="On object clicked" sid="919129031541441" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                    <param id="2" name="Object clicked">tb_pause</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-36" name="Save" sid="200437686888971" type="System">
+                    <param id="0" name="Slot">&quot;myplayer&quot;</param>
+                </action>
+                <action id="-2" name="Go to layout" sid="306177558470589" type="System">
+                    <param id="0" name="Layout">menu-utama</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="530722891340138">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="956223293836655" type="peluru_musuh">
+                    <param id="0" name="Object">player</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-11" name="Subtract from" sid="382388337880221" type="System">
+                    <param id="0" name="Variable">nyawa_player</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+                <action id="-9" name="Destroy" sid="291292789125494" type="peluru_musuh" />
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
