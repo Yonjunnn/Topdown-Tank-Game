@@ -21,7 +21,7 @@ This project was developed to explore and implement basic 2D game development co
 
 ## 📸 Game Preview
 
-![Topdown Tank Game Preview](Game/Preview/Preview.png)
+![Topdown Tank Game Preview](Top%20Down%20Tank/Preview/Preview.png)
 
 ## 📂 Project Information
 
