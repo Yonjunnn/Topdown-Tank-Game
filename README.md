@@ -35,7 +35,9 @@ This project was developed to explore and implement basic 2D game development co
 
 ## 👨‍💻 Developer
 
-Developed using Construct 2.
+**Yuan Eka Pratama**
+
+Graphic Designer | Web Developer | Game Developer
 
 ---
 
